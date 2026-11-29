@@ -1,0 +1,109 @@
+{
+  "fill": {
+    "automatic-gradient": "extended-srgb:0.09412,0.76078,0.61176,1.00000"
+  },
+  "groups": [
+    {
+      "name": "Face",
+      "layers": [
+        {
+          "name": "Shine",
+          "image-name": "Shine.svg",
+          "glass": false
+        },
+        {
+          "name": "Face",
+          "image-name": "Face.svg",
+          "glass": false
+        },
+        {
+          "name": "Cheeks",
+          "image-name": "Cheeks.svg",
+          "glass": false,
+          "opacity": 0.75
+        }
+      ],
+      "shadow": {
+        "kind": "none",
+        "opacity": 0.5
+      },
+      "translucency": {
+        "enabled": false,
+        "value": 0.5
+      }
+    },
+    {
+      "name": "Body",
+      "layers": [
+        {
+          "name": "Body",
+          "image-name": "Body.svg",
+          "glass": true
+        }
+      ],
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.55
+      },
+      "translucency": {
+        "enabled": false,
+        "value": 0.5
+      }
+    },
+    {
+      "name": "Flame",
+      "layers": [
+        {
+          "name": "Flame",
+          "image-name": "Flame.svg",
+          "glass": true
+        }
+      ],
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.4
+      },
+      "translucency": {
+        "enabled": false,
+        "value": 0.5
+      }
+    },
+    {
+      "name": "Dark Background",
+      "blur-material": null,
+      "layers": [
+        {
+          "name": "Dark Background",
+          "image-name": "Background.svg",
+          "glass": false,
+          "fill-specializations": [
+            {
+              "appearance": "dark",
+              "value": {
+                "linear-gradient": [
+                  "extended-srgb:0.04314,0.41961,0.34118,1.00000",
+                  "extended-srgb:0.00784,0.14902,0.12549,1.00000"
+                ]
+              }
+            }
+          ],
+          "hidden-specializations": [
+            {
+              "appearance": "light",
+              "value": true
+            },
+            {
+              "appearance": "tinted",
+              "value": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "supported-platforms": {
+    "squares": [
+      "macOS"
+    ]
+  }
+}
